@@ -134,30 +134,30 @@ Sunday                   245 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Regina
 
 💬 Programming Languages: 
-YAML                     2 hrs 42 mins       ████████████░░░░░░░░░░░░░   47.41 % 
-JSON                     1 hr 39 mins        ███████░░░░░░░░░░░░░░░░░░   29.14 % 
-Bash                     36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.65 % 
-TypeScript               9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.89 % 
-Markdown                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
+YAML                     2 hrs 53 mins       ███████████░░░░░░░░░░░░░░   45.26 % 
+JSON                     1 hr 39 mins        ███████░░░░░░░░░░░░░░░░░░   26.08 % 
+Bash                     36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.53 % 
+Charmci                  28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.56 % 
+TypeScript               9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.59 % 
 
 🔥 Editors: 
-WebStorm                 5 hrs 1 min         ██████████████████████░░░   87.86 % 
-Claude Code              32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.50 % 
-PyCharm                  9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
+WebStorm                 5 hrs 41 mins       ██████████████████████░░░   89.14 % 
+Claude Code              32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 % 
+PyCharm                  9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.36 % 
 
 🐱‍💻 Projects: 
-conformer                4 hrs 16 mins       ███████████████████░░░░░░   74.80 % 
-san-pedro-digitalization-1 hr 17 mins        ██████░░░░░░░░░░░░░░░░░░░   22.56 % 
-feature_class_creator    9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
+conformer                4 hrs 16 mins       █████████████████░░░░░░░░   66.94 % 
+san-pedro-digitalization-1 hr 57 mins        ████████░░░░░░░░░░░░░░░░░   30.71 % 
+feature_class_creator    9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.36 % 
 
 💻 Operating System: 
-Windows                  5 hrs 43 mins       █████████████████████████   100.00 % 
+Windows                  6 hrs 23 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 40 mins (11.78%)
+⏱ AI Coding Time: 40 mins (10.54%)
 
 ✍️ 928 lines written by AI, 37 lines written by hand (96.17% AI-written)
 
@@ -193,5 +193,5 @@ C#                       2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Tiefin-Coulibaly/Tiefin-Coulibaly/main/assets/bar_graph.png)
 
 
- Last Updated on 30/11/2026 18:59:51 UTC
+ Last Updated on 02/12/2026 02:02:21 UTC
 <!--END_SECTION:waka-->
