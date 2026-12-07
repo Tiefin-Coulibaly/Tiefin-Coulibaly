@@ -93,13 +93,13 @@ const mamadou = {
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-63%20hrs%2010%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.50%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.52%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 140.7 kB Used in GitHub's Storage 
+> 📦 139.9 kB Used in GitHub's Storage 
  > 
-> 🏆 542 Contributions in the Year 2026
+> 🏆 544 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -110,21 +110,21 @@ const mamadou = {
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                510 commits         ███████░░░░░░░░░░░░░░░░░░   28.38 % 
-🌆 Daytime                529 commits         ███████░░░░░░░░░░░░░░░░░░   29.44 % 
-🌃 Evening                646 commits         █████████░░░░░░░░░░░░░░░░   35.95 % 
+🌞 Morning                509 commits         ███████░░░░░░░░░░░░░░░░░░   28.29 % 
+🌆 Daytime                532 commits         ███████░░░░░░░░░░░░░░░░░░   29.57 % 
+🌃 Evening                646 commits         █████████░░░░░░░░░░░░░░░░   35.91 % 
 🌙 Night                  112 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.23 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   242 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
-Tuesday                  277 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.41 % 
-Wednesday                264 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
-Thursday                 289 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.08 % 
-Friday                   261 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.52 % 
-Saturday                 225 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.52 % 
-Sunday                   239 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
+Monday                   242 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
+Tuesday                  277 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.40 % 
+Wednesday                264 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
+Thursday                 289 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.06 % 
+Friday                   260 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.45 % 
+Saturday                 225 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.51 % 
+Sunday                   242 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
 ```
 
 
@@ -134,45 +134,45 @@ Sunday                   239 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Regina
 
 💬 Programming Languages: 
-TypeScript               3 hrs 40 mins       ██████████░░░░░░░░░░░░░░░   40.07 % 
-Python                   1 hr 46 mins        █████░░░░░░░░░░░░░░░░░░░░   19.43 % 
-Markdown                 1 hr 29 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.34 % 
-YAML                     54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.91 % 
-Charmci                  30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
+TypeScript               6 hrs 16 mins       ████████████░░░░░░░░░░░░░   46.60 % 
+Markdown                 3 hrs               ██████░░░░░░░░░░░░░░░░░░░   22.31 % 
+Python                   1 hr 46 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.20 % 
+YAML                     54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.73 % 
+Charmci                  30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
 
 🔥 Editors: 
-WebStorm                 5 hrs 3 mins        ██████████████░░░░░░░░░░░   55.17 % 
-Claude Code              2 hrs 6 mins        ██████░░░░░░░░░░░░░░░░░░░   23.00 % 
-PyCharm                  1 hr 59 mins        █████░░░░░░░░░░░░░░░░░░░░   21.83 % 
+WebStorm                 7 hrs 8 mins        █████████████░░░░░░░░░░░░   52.94 % 
+Claude Code              4 hrs 20 mins       ████████░░░░░░░░░░░░░░░░░   32.23 % 
+PyCharm                  1 hr 59 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.83 % 
 
 🐱‍💻 Projects: 
-san-pedro-digitalization-7 hrs 9 mins        ████████████████████░░░░░   78.17 % 
-feature_class_creator    1 hr 59 mins        █████░░░░░░░░░░░░░░░░░░░░   21.83 % 
+san-pedro-digitalization-11 hrs 28 mins      █████████████████████░░░░   85.17 % 
+feature_class_creator    1 hr 59 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.83 % 
 
 💻 Operating System: 
-Windows                  9 hrs 9 mins        █████████████████████████   100.00 % 
+Windows                  13 hrs 28 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 7 mins (34.21%)
+⏱ AI Coding Time: 5 hrs 44 mins (42.57%)
 
-✍️ 1,540 lines written by AI, 16 lines written by hand (98.97% AI-written)
+✍️ 5,375 lines written by AI, 31 lines written by hand (99.43% AI-written)
 
-🔤 920,318 Input Tokens, 147,605 Output Tokens
+🔤 1,951,649 Input Tokens, 499,907 Output Tokens
 
-💵 $15.33 Estimated AI Cost This Week
+💵 $40.63 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 38 AI Prompts
+🧠 4 AI Sessions, 59 AI Prompts
 
-Opus                     1,975 lines         █████████████████████████   100.00 % 
+Opus                     6,138 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.97% of written lines came from AI
-📝 Concise Prompter — average 465 characters per prompt
-🔁 Iterative Prompter — average 19 prompts per session
-🚀 High AI Trust — 0.8% of changed lines were hand-edited
+🤖 AI-Driven — 99.43% of written lines came from AI
+📄 Detailed Prompter — average 636 characters per prompt
+🔁 Iterative Prompter — average 15 prompts per session
+🚀 High AI Trust — 0.5% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -192,5 +192,5 @@ C#                       2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Tiefin-Coulibaly/Tiefin-Coulibaly/main/assets/bar_graph.png)
 
 
- Last Updated on 06/12/2026 15:32:48 UTC
+ Last Updated on 07/12/2026 19:03:13 UTC
 <!--END_SECTION:waka-->
