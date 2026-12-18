@@ -89,15 +89,15 @@ const mamadou = {
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-140%20hrs%2014%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-143%20hrs%2042%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-74%20hrs%2058%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-75%20hrs%2056%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.60%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 140.8 kB Used in GitHub's Storage 
+> 📦 140.9 kB Used in GitHub's Storage 
  > 
 > 🏆 554 Contributions in the Year 2026
  > 
@@ -134,43 +134,45 @@ Sunday                   247 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Regina
 
 💬 Programming Languages: 
-TypeScript               9 hrs 51 mins       ██████████████████░░░░░░░   70.84 % 
-Markdown                 2 hrs 42 mins       █████░░░░░░░░░░░░░░░░░░░░   19.49 % 
-SQL                      34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.08 % 
-JSON                     30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
-YAML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
+TypeScript               11 hrs 22 mins      █████████████████░░░░░░░░   69.84 % 
+Markdown                 3 hrs 10 mins       █████░░░░░░░░░░░░░░░░░░░░   19.55 % 
+JSON                     36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
+SQL                      34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.49 % 
+Python                   17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
 
 🔥 Editors: 
-WebStorm                 8 hrs 45 mins       ████████████████░░░░░░░░░   62.96 % 
-Claude Code              5 hrs 9 mins        █████████░░░░░░░░░░░░░░░░   37.04 % 
+WebStorm                 10 hrs 5 mins       ███████████████░░░░░░░░░░   61.98 % 
+Claude Code              5 hrs 54 mins       █████████░░░░░░░░░░░░░░░░   36.27 % 
+PyCharm                  17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
 
 🐱‍💻 Projects: 
-san-pedro-digitalization-13 hrs 54 mins      █████████████████████████   100.00 % 
+san-pedro-digitalization-16 hrs              █████████████████████████   98.26 % 
+Solution testing         17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
 
 💻 Operating System: 
-Windows                  13 hrs 54 mins      █████████████████████████   100.00 % 
+Windows                  16 hrs 17 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 58 mins (50.09%)
+⏱ AI Coding Time: 7 hrs 54 mins (48.53%)
 
-✍️ 4,868 lines written by AI, 261 lines written by hand (94.91% AI-written)
+✍️ 5,780 lines written by AI, 278 lines written by hand (95.41% AI-written)
 
-🔤 2,963,690 Input Tokens, 581,151 Output Tokens
+🔤 3,431,971 Input Tokens, 691,269 Output Tokens
 
-💵 $59.52 Estimated AI Cost This Week
+💵 $70.20 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 79 AI Prompts
+🧠 7 AI Sessions, 90 AI Prompts
 
-Opus                     5,360 lines         █████████████████████████   100.00 % 
+Opus                     6,284 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 94.91% of written lines came from AI
-📄 Detailed Prompter — average 1,126 characters per prompt
+🤖 AI-Driven — 95.41% of written lines came from AI
+📄 Detailed Prompter — average 1,191 characters per prompt
 🔁 Iterative Prompter — average 13 prompts per session
-🚀 High AI Trust — 4.69% of changed lines were hand-edited
+🚀 High AI Trust — 4.28% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -190,5 +192,5 @@ C#                       2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Tiefin-Coulibaly/Tiefin-Coulibaly/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 12:50:15 UTC
+ Last Updated on 18/12/2026 12:29:36 UTC
 <!--END_SECTION:waka-->
