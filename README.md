@@ -89,15 +89,15 @@ const mamadou = {
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-178%20hrs%2020%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-178%20hrs%2023%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-90%20hrs%205%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.63%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.64%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 141.2 kB Used in GitHub's Storage 
+> 📦 141.8 kB Used in GitHub's Storage 
  > 
 > 🏆 564 Contributions in the Year 2026
  > 
@@ -110,21 +110,21 @@ const mamadou = {
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                541 commits         ███████░░░░░░░░░░░░░░░░░░   29.18 % 
-🌆 Daytime                543 commits         ███████░░░░░░░░░░░░░░░░░░   29.29 % 
-🌃 Evening                651 commits         █████████░░░░░░░░░░░░░░░░   35.11 % 
-🌙 Night                  119 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
+🌞 Morning                545 commits         ███████░░░░░░░░░░░░░░░░░░   29.33 % 
+🌆 Daytime                543 commits         ███████░░░░░░░░░░░░░░░░░░   29.22 % 
+🌃 Evening                651 commits         █████████░░░░░░░░░░░░░░░░   35.04 % 
+🌙 Night                  119 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   244 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.16 % 
-Tuesday                  280 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.10 % 
-Wednesday                272 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
-Thursday                 299 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.13 % 
-Friday                   274 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.78 % 
-Saturday                 235 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.68 % 
-Sunday                   250 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.48 % 
+Monday                   248 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.35 % 
+Tuesday                  280 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
+Wednesday                272 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.64 % 
+Thursday                 299 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.09 % 
+Friday                   274 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.75 % 
+Saturday                 235 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.65 % 
+Sunday                   250 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
 ```
 
 
@@ -134,45 +134,45 @@ Sunday                   250 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Regina
 
 💬 Programming Languages: 
-TypeScript               16 hrs 22 mins      ████████████████░░░░░░░░░   62.85 % 
-SQL                      5 hrs 18 mins       █████░░░░░░░░░░░░░░░░░░░░   20.39 % 
-Markdown                 3 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
-JSON                     20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.30 % 
-JSON-lines               6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
+TypeScript               12 hrs 36 mins      ███████████████░░░░░░░░░░   60.90 % 
+SQL                      4 hrs 44 mins       ██████░░░░░░░░░░░░░░░░░░░   22.86 % 
+Markdown                 2 hrs 44 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
+JSON                     20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
+JSON-lines               6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 % 
 
 🔥 Editors: 
-WebStorm                 15 hrs 49 mins      ███████████████░░░░░░░░░░   60.73 % 
-Claude Code              9 hrs 16 mins       █████████░░░░░░░░░░░░░░░░   35.58 % 
-DataGrip                 57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 % 
+WebStorm                 12 hrs 34 mins      ███████████████░░░░░░░░░░   60.72 % 
+Claude Code              7 hrs 10 mins       █████████░░░░░░░░░░░░░░░░   34.63 % 
+DataGrip                 57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
 
 🐱‍💻 Projects: 
-san-pedro-digitalization-25 hrs 5 mins       ████████████████████████░   96.31 % 
-default                  57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 % 
+san-pedro-digitalization-19 hrs 45 mins      ████████████████████████░   95.35 % 
+default                  57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
 
 💻 Operating System: 
-Windows                  26 hrs 3 mins       █████████████████████████   100.00 % 
+Windows                  20 hrs 42 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 54 mins (41.86%)
+⏱ AI Coding Time: 8 hrs 12 mins (39.59%)
 
-✍️ 9,675 lines written by AI, 2,295 lines written by hand (80.83% AI-written)
+✍️ 7,481 lines written by AI, 2,268 lines written by hand (76.74% AI-written)
 
-🔤 5,891,307 Input Tokens, 958,042 Output Tokens
+🔤 5,122,840 Input Tokens, 758,042 Output Tokens
 
-💵 $104.11 Estimated AI Cost This Week
+💵 $85.23 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 88 AI Prompts
+🧠 4 AI Sessions, 64 AI Prompts
 
-Opus                     10,246 lines        █████████████████████████   100.00 % 
+Opus                     7,893 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 80.83% of written lines came from AI
-📚 Verbose Prompter — average 1,693 characters per prompt
-🔁 Iterative Prompter — average 18 prompts per session
-🚀 High AI Trust — 29.8% of changed lines were hand-edited
+🤖 AI-Driven — 76.74% of written lines came from AI
+📚 Verbose Prompter — average 2,295 characters per prompt
+🔁 Iterative Prompter — average 16 prompts per session
+🚀 High AI Trust — 35.42% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -192,5 +192,5 @@ C#                       2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Tiefin-Coulibaly/Tiefin-Coulibaly/main/assets/bar_graph.png)
 
 
- Last Updated on 27/12/2026 13:01:31 UTC
+ Last Updated on 28/12/2026 16:16:12 UTC
 <!--END_SECTION:waka-->
